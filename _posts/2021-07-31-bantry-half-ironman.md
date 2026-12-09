@@ -78,7 +78,7 @@ In terms of lessons learned, eating less worked mostly well for me. I put flavou
 
 My back and shoulders ached from the swim, but all was fine in a few days. Breathing was an issue again, with the hours of slow shallow breaths affecting me for a week. Something I needed to work on. Worst outcome was the fear I had every time I swam over the next month. Every fish I saw, every reed or grass I touched I'd tense up, shuddering. It was hard to overcome and wasn't fully better by the full Ironman, but I swam as much as I could and tried to build comfort back.
 
-I hope this doesn't turn anyone away from doing this race. On a day with no sea life and no wind it would probably be lovely, especially if you can let yourself enjoy the run. For me the difficulty for spectators to drop in takes away from it a lot. However, I have to say the feeling of running along a landing strip, painted markings and all, made for an incredible experience. HARDMAN have an amazing race here, and I couldn't wait to take on their biggest test in [Killarney](killarney-full-ironman).
+I hope this doesn't turn anyone away from doing this race. On a day with no sea life and no wind it would probably be lovely, especially if you can let yourself enjoy the run. For me the difficulty for spectators to drop in takes away from it a lot. However, I have to say the feeling of running along a landing strip, painted markings and all, made for an incredible experience. Hardman have an amazing race here, and I couldn't wait to take on their biggest test in [Killarney](killarney-full-ironman).
 
 <p align="center" width="100%">
     <img width="400" src="/images/halfbantry10.jpeg">

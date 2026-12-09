@@ -6,7 +6,7 @@ date:   2020-09-26 12:00:0 +0000
 image:  '/images/valentia1-0.webp'
 tags:   [Triathlon]
 ---
-HARDMAN's Valentia Island sprint triathlon was my first taste of the sport. It's a very unique race and it's what hooked me. This is an account of my experience as a complete novice.
+Hardman's Valentia Island sprint triathlon was my first taste of the sport. It's a very unique race and it's what hooked me. This is an account of my experience as a complete novice.
 
 When the pandemic hit, I made banana bread and took up running like everyone else. The baking fell away quickly, but the running was more fun. I set a goal of completing the Cork City marathon in May thinking this Covid thing would have subsided in a few months, oops. Although Cork was cancelled, on the same day I ran my own marathon in Limerick. With that barrier broken I decided I'd also do a triathlon. I didn't know about the different distances at the time, but had my eye on the Fermoy Sprint, until my friend Sinead convinced me this one in September would be better for our first. So we both signed up and she appears to have been right.
 

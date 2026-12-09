@@ -37,13 +37,13 @@ When seeking out a training plan all roads lead to Don Fink. He and his wife hav
 
 I won't go into detail on the plans format or reasoning as the book is incredible for this. Everything is balanced, logical and manageable. The workouts seem too short at times, but just trust it. They add up over the weeks, and the key is building slowly to avoid injury. Todays workout is chosen to help you recover from yesterday, and prepare for tomorrow. 
 
-I knew anything like this is better shared, but this was a level of craziness beyond my friends. The only hope was Jamie Fennell so I asked him. Somehow, he signed up too! He had more experience in the water and a lot more on the bike, so maybe that would balance us out. His old athletics coach assured him that signing up was half the battle and gave some good tips too. Following the same plan, we both started into the initial weeks.
+I knew anything like this is better shared, but this was a level of craziness beyond most of my friends. The only hope was Jamie Fennell so I asked him. Somehow, he signed up too! He had more experience in the water and a lot more on the bike, so maybe that would balance us out. His old athletics coach assured him that signing up was half the battle and gave some good tips too. Following the same plan, we both started into the initial weeks.
 
 <p align="center" width="100%">
     <img width="400" src="/images/hardman2.webp">
 </p>
 
-Swimming was my weakest area and made me most nervous. The pools were closed throughout so I only swam in open water. The early days were horrific, with thermals, wetsuit, neoprene hood, gloves and booties still not enough. An Orca swimming wetsuit I had invested in made me slower with less buoyancy, but now I looked the part. As the weather got better, so did I. We had a lot of nice sunny days in the Shannon river, swimming with friends over the summer. My pace was always slow, but Ironman swimming is inefficient anyway. It relies mainly on arms to save the legs for what's to come. Slow was fine once you made the cutoff and felt okay starting onto the bike. I think the early icy days had me ready for anything.
+Swimming was my weakest area and made me most nervous. The pools were closed throughout so I only swam in open water. The early days were horrific, with thermals, wetsuit, neoprene hood, gloves and booties still not enough. An Orca swimming wetsuit I invested in made me slower with less buoyancy, but now I looked the part. As the weather got better, so did I. We had a lot of nice sunny days in the Shannon river, swimming with friends over the summer. My pace was always slow, but Ironman swimming is inefficient anyway. It relies mainly on arms to save the legs for what's to come. Slow was fine once you made the cutoff and felt okay starting onto the bike. I think the early icy days had me ready for anything.
 
 <p align="center" width="100%">
     <img width="300" src="/images/hardman3.webp">
@@ -55,7 +55,7 @@ Cycling like this was new to me, but it got easier when I bought a used racer on
     <img width="400" src="/images/hardman12.jpeg">
 </p>
 
-Running was my strongest area, having run a marathon distance before. The plan focused on managing heart rate zones. Targeted zone work trains fast recovery, and prepares you for raceday where you can never go above Zone 2 (that's the trick). I quickly realised Zone 1 & 2 for me was freely talking, Zone 3 was panting. That was easier for me to track and seemed to work fine. The workouts were manageable because even in bad weather they took a lot less time than the cycles. My only 'injury' was early on; a sore calf from rushing on some stairs at work. I felt like an idiot and forced myself to do nothing stupid until the race was done. My fitness came on hugely and I did a half marathon every month as well as focussed a lot on technique. In general, the runs where my stomach behaved were great, and I prayed from early on that the race would be one of those days.
+Running was my strongest area, having unofficially run a marathon before. The plan focused on managing heart rate zones. Targeted zone work trains fast recovery, and prepares you for raceday where you can never go above Zone 2 (that's the trick). I quickly realised Zone 1 & 2 for me was freely talking, Zone 3 was panting. That was easier for me to track and seemed to work fine. The workouts were manageable because even in bad weather they took a lot less time than the cycles. My only 'injury' was early on; a sore calf from rushing on some stairs at work. I felt like an idiot and forced myself to do nothing stupid until the race was done. My fitness came on hugely and I did a half marathon every month as well as focussed a lot on technique. In general, the runs where my stomach behaved were great, and I prayed from early on that the race would be one of those days.
 
 <p align="center" width="100%">
     <img width="400" src="/images/hardman4.webp">
@@ -71,7 +71,7 @@ Throughout my plan I did two half Ironman's, in [Waterville](waterville-half-iro
     <img width="400" src="/images/hardman5.webp">
 </p>
 
-In the final weeks I was the fittest I've ever been. Iron Fit as the book calls it. I swam 5km on one beautiful sunny day, very slowly, but I was so proud. I also cycled my first century (100 miles or 160km) and did half marathons like they were nothing. I had missed a lot more workouts from the plan than I care to admit (life gets in the way) but I felt excited to run into the unknown and test what I could do. The last two weeks tapered off to allow the body to recover and all of a sudden the race was staring us down. 
+In the final weeks I was the fittest I've ever been. Iron Fit as the book calls it. I swam 5km on one beautiful sunny day, very slowly, but I was so proud. I also cycled my first century (100 miles or 160km) and did half marathons like they were nothing. I had missed a lot more workouts from the plan than I care to admit (life gets in the way), but I felt excited to run into the unknown and test what I could do. The last two weeks tapered off to allow the body to recover and all of a sudden the race was staring us down. 
 
 I got an AirBnB in Killarney with my family. The day before I filled my bottles and finalised the chaotic contents of all the different bags. That night Jamie & I scoped out the swim while dropping off transition bags, our bikes and collecting race packs.
 
@@ -79,7 +79,7 @@ I got an AirBnB in Killarney with my family. The day before I filled my bottles 
     <img width="400" src="/images/hardman6.webp">
 </p>
 
-After I walked a lap of the run and I drank a tonne of water. My last dinner was a pizza and I was in bed by 8:00pm. Feeling as excited as nervous.
+With my transition area setup, I walked a lap on the run route and I drank a tonne of water. My last dinner was a pizza and I was in bed by 8:00pm. Feeling as excited as nervous.
 
 ## Race Day
 
@@ -97,7 +97,7 @@ Alan Ryan gave his usual few words, after which the fastest swimmers entered the
     <img width="400" src="/images/hardman13.jpeg">
 </p>
 
-Slow but comfortable. That was both my goal and my experience of the swim. The lake was warm, deep and had no reeds or fish anywhere. The fresh water is slow with less buoyancy, but I'd practiced in rivers and this may have been the nicest swim I've ever done. Our course was two laps around a triangle of yellow buoys, with smaller orange ones to guide between. The farthest one looked an eternity away. I focussed on my breathing, making sure to do nothing but the relaxed pace I knew. Even the first and closest buoy took a long time to pass, but it eventually did. Early in the race it was crowded. There were several times I had people hitting or kicking me, but I just moved or stopped to let them pass. I did worry about the ankle timing chip being knocked off when people were hitting that, but no such issues. 
+Slow but comfortable. That was both my goal and my experience of the swim. The lake was warm, deep and had no reeds or fish anywhere. The fresh water is slow with less buoyancy, but fine to me as I'd practiced in rivers. In fact, this was likely the nicest swim I've ever done. Our course was two laps around a triangle of yellow buoys, with smaller orange ones to guide between. The farthest one looked an eternity away. I focussed on my breathing, making sure to do nothing but the relaxed pace I knew. Even the first and closest buoy took a long time to pass, but it eventually did. Early in the race it was crowded. There were several times I had people hitting or kicking me, but I just moved or stopped to let them pass. I did worry about the ankle timing chip being knocked off when people were hitting that, but no such issues. 
 
 The swimmers spread out a lot towards the end of the first lap. For a long time I had no one near me at all. I sang songs in my head and visualised the moment I'd walk out of the water. I can only breath to the right side, so I'd inhale every four strokes and sight every eight. I'd close my eyes in between and go into what felt like a meditative trance. At my pace it felt like there was very little effort required, so I felt amazing going into the second lap. I looked forward to the two orange buoys that made the longest single leg. Doing so made the shorter ones fly by. The long one itself did too, and all of a sudden I was on the home stretch. 
 
@@ -117,11 +117,11 @@ I'd been wanting to cycle the Ring of Kerry anyway so this was exciting. It was 
 
 The idea of doing the Ring of Kerry backwards is to have the main traffic and tour buses against you. As the day goes on, the benefit becomes apparent. The coastal road to Sneem dragged on, the climb after it did too, and with the sun high in the sky I was feeling tired approaching the halfway point in Waterville. The views out here were incredible, with nothing stopping your sight for miles, out to the Skelligs and beyond. In Waterville we collected the bags we'd dropped off last night. I took a minute to eat my Nutella sandwich here and fill up my water.
 
-If the cycle had been this distance I would have been very happy. While I felt okay and kept a good pace, my back was aching. I had a worrying tightness in my right foot, but relying on my left more was easing that. The route felt relentless, a rollercoaster of peaks and valleys combined with headwinds, seeming never ending.
+If the cycle had been this distance I would have been very happy. While I felt okay and kept a good pace, my back was aching. I had a worrying tightness in my right foot, but relying on my left more was easing that. The route felt relentless, a rollercoaster of peaks and valleys combined with headwinds, seemed never ending.
 
-My plan was to always spin my legs, stay in a low gear with high cadence and don't allow my heart rate above 155bpm (roughly, I judged by feeling only). After Waterville I overtook a slow tractor on a bad section of road and sped away, losing sight of him. On the next uphill there he was, trying to overtake me. I went quickly so he wouldn't and sped away on the downhill again. That repeated once more and I was convinced I'd screwed myself. It had been ten minutes of flat out racing for sections, but behind him I'd be crawling. It tired and stressed me until I passed another cyclist. Their problem now, but I feared it would haunt me later.
+My plan was to always spin my legs, stay in a low gear with high cadence and don't allow my heart rate above 155bpm (roughly, I judged by feeling only). After Waterville, I overtook a slow tractor on a bad section of road and sped away, losing sight of him. On the next uphill there he was, trying to overtake me. I went quickly so he wouldn't and sped away on the downhill again. That repeated once more and I was convinced I'd screwed myself. It had been ten minutes of flat out racing for sections, but behind him I'd be crawling. It tired and stressed me until I passed another cyclist. Their problem now, but I feared the over exertion may haunt me later.
 
-I'd hoped Cahersiveen at 120km would feel like a home stretch but was far from it. Headwinds hit hard and the hilly road all the way home was tough. Kell's and Mountain Stage are very scenic but you work hard to get up there. I took my only other stop here to do a minute of stretching as my back was very sore now. Through Glenbeigh at 145km I was so ready to run.
+I'd hoped everything after Cahersiveen at 120km would feel like a home stretch. It did not. Headwinds hit hard and the hilly road all the way home was tough. Kell's and Mountain Stage are very scenic but you work hard to get up there. I took my only other stop here to do a minute of stretching as my back was very sore now. Through Glenbeigh at 145km I was so ready to run.
 
 <p align="center" width="100%">
     <img width="400" src="/images/hardman17.jpeg">
@@ -131,13 +131,13 @@ Finally I reached Killorglin. There was a water station here that I used. Traffi
 
 I dropped the bike in transition, changed clothes and put on more sun cream. I was shattered, but so happy to be off the bike. A voice in my head told me this run would be as hard as that cycle, but I chose to ignore that. With my running belt full of snacks and water, I was off.
 
-The run used to be three laps of a 14km loop until some 2020 flooding. Then it became ten laps of a hillier 4.2km loop which they've continued. I liked the route because you passed supporters and aid stations more often. Early in my first lap I spotted Jamie who was on his second, and we stuck together. The legs felt good and that lap flew by, except for the hill.
+The run route used to be three laps of a 14km loop until some 2020 flooding. Then it became ten laps of a hillier 4.2km loop which they've continued. I liked the route because you passed supporters and aid stations more often. Early in my first lap I spotted Jamie who was on his second, and we stuck together. The legs felt good and that lap flew by, except for the hill.
 
 <p align="center" width="100%">
     <img width="400" src="/images/hardman18.jpeg">
 </p>
 
-Jamie's parents and girlfriend Anna cheered us on every lap. My family and friends; Seán, Joe, Katie & Eoghan had all come to support us too, sitting on top of the worst hill. Primed to get the least flattering photos, but also giving jellies to everyone where they were needed most. They had signs and t-shirts that were extremely embarrassing, but also a funny surprise and much appreciated.
+Jamie's parents and girlfriend Anna cheered us on every lap. My family and friends; Seán, Joe, Katie & Eoghan had all come to support us too, sitting on top of the worst hill. Primed to get the least flattering photos, but also giving jellies to everyone where they were needed most. They had made signs and t-shirts that were extremely embarrassing, but also a funny surprise and much appreciated.
 
 <p align="center" width="100%">
     <img width="400" src="/images/hardman19.jpeg">
@@ -161,7 +161,7 @@ As the laps went on it was an internal battle. I'd start to walk and have to con
     <img width="300" src="/images/hardman21.jpeg">
 </p>
 
-Whatever was in the air dragged me forward and every lap as I passed the finish line I'd dream of my turn. It became routine towards the end. I'd have some flat coke twice per lap, a jelly at another point, visit my tree at another and all the while give out to myself when I'd walk. It was always amazing to see my crew on top of the hill, even though I was most shattered here.
+Whatever was in the air dragged me forward, and every lap as I passed the finish line I'd dream of my turn. It became routine towards the end. I'd have some flat coke twice per lap, a jelly at another point, visit my tree at another and all the while give out to myself when I'd walk. It was always amazing to see my crew on top of the hill, even though I was most shattered here.
 
 <p align="center" width="100%">
     <img width="300" src="/images/hardman9.webp">
@@ -179,7 +179,7 @@ The finish line was the happiest moment of my life. I was an overwhelmed, confus
 
 We were in no rush as we took our photos and had some of the free food. We packed our gear, loaded bikes onto the car (took them down again because I forgot the carpark had height barriers) and went back to our AirBnB. 
 
-The finish had given me new energy. I unpacked that night and stayed up for all the celebrations. Eoghan and Seán stayed over and it was a perfect end. I stuck to water instead of alcohol (mostly) and couldn't believe how good my legs and body felt. Salt & Vinegar Pringles were like a gift from the Gods and I slept as amazingly well as you'd expect.
+The finish had given me a new energy. I unpacked that night and stayed up for all the celebrations. Eoghan and Seán stayed over and it was a perfect end. I stuck to water instead of alcohol (mostly) and couldn't believe how good my legs and body felt. Salt & Vinegar Pringles were like a gift from the Gods, and I slept as amazingly well as you'd expect.
 
 We met Jamie and Anna the next day for breakfast. Lying out on the grass with them we talked about the experience. Our legs and bodies felt remarkably well and we talked about all the possibilities now that we'd broken that barrier. Neither of us were sure what would be next, but it was very clear that anything was possible.
 

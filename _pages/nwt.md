@@ -147,7 +147,6 @@ I hiked this on an unusually mild December weekend. It's logistically easy if do
 - Leitrim Way	(27km)  
 - Westmeath Way	(33km)  
 - Nore Valley Way (34km)  
-- 	(45km)  
 - Slí na Finne, Donegal	(51km)  
 - Hymany Way	(55km)  
 - Tipperary Heritage Way	(56km)  

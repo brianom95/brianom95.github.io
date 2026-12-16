@@ -128,12 +128,25 @@ Seán, Laure, Mairéad & I hiked the route from Shankill to Tallaght. This is pr
 
 ---
 
+## 9. North Kerry Way
+#### 48km | xxm Gain | Linear |  2 Days  
+**Completed: 13 Dec 2026**
+
+
+7/10
+
+<p align="center" width="100%">
+    <img width="450" src="/images/nwt9.jpeg">
+</p>
+
+---
+
 ## What's Left
 - Cavan Way	(22km)  
 - Leitrim Way	(27km)  
 - Westmeath Way	(33km)  
 - Nore Valley Way (34km)  
-- North Kerry Way	(45km)  
+- 	(45km)  
 - Slí na Finne, Donegal	(51km)  
 - Hymany Way	(55km)  
 - Tipperary Heritage Way	(56km)  

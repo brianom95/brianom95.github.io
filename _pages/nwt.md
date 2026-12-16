@@ -129,9 +129,10 @@ Seán, Laure, Mairéad & I hiked the route from Shankill to Tallaght. This is pr
 ---
 
 ## 9. North Kerry Way
-#### 48km | xxm Gain | Linear |  2 Days  
+#### 48km | 660m Gain | Linear |  2 Days  
 **Completed: 13 Dec 2026**
 
+I hiked this on an unusually mild December weekend. It's logistically easy if done in two days. Park in Ballyheigue, short bus to Tralee, then hike the 24km back to the car. This is both your halfway point and finish, with the second 24km being a loop of Kerry Head to the north. Day 1 is very pretty, walking coastline and beach. Some late rain and wind had me cold, but I warmed up in a pub that evening. Camping on Banna Beach it never dropped below 9degC! Day 2 has all the climbs and some nice views. It was muddy, and I got chased by three separate dogs, but overall a lovely, dry day out. This route is overall a lot of road, but was worth it for the scenery. 
 
 7/10
 
